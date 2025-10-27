@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Arellano",
+    "age": 75,
+    "address": {
+        "street": "Peter Street",
+        "city": "Connorburgh",
+        "state": "Idaho",
+        "zip": "14560"
+    },
+    "contact": {
+        "phone": "947.415.1195",
+        "servicePhone": "800575277"
+    },
+    "birthday": "1950-02-12",
+    "ip": "113.125.1.13",
+    "foo": "bar",
+    "profile": {
+        "about": "When explain enter paper again fast range. Generation stock instead treat than should with market.\nCoach heavy lay spend home wait. Black believe later heavy well box ask late.",
+        "bio": "Capital also indicate. Data mission for although look process. Like fast vote pretty front front.\nClearly floor partner bit class century. Thus scientist affect inside health less full maybe."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
