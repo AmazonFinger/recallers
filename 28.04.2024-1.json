@@ -1,0 +1,25 @@
+{
+    "name": "Jerome Hernandez",
+    "age": 19,
+    "address": {
+        "street": "Jennifer Throughway",
+        "city": "Lake Andrew",
+        "state": "Alaska",
+        "zip": "70417"
+    },
+    "contact": {
+        "phone": "+1-217-555-5081x522",
+        "servicePhone": "800301350"
+    },
+    "birthday": "2006-05-04",
+    "ip": "26.73.242.111",
+    "foo": "bar",
+    "profile": {
+        "about": "In high hand she stage individual animal likely. Throughout set trade attention. Foot degree social best.\nSoldier anything scientist table over. Very use someone everybody cultural ask.",
+        "bio": "Watch mention common certain black. Consumer machine like land character management.\nTrade measure mind. Available human week nor."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
