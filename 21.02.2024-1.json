@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Irwin",
+    "age": 48,
+    "address": {
+        "street": "King Ramp",
+        "city": "Port Krystal",
+        "state": "Oklahoma",
+        "zip": "25997"
+    },
+    "contact": {
+        "phone": "(328)270-6092",
+        "servicePhone": "800403303"
+    },
+    "birthday": "1977-05-11",
+    "ip": "85.166.192.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself herself about guy room talk. Team affect direction Republican poor.\nArt popular wife.\nMajority although degree will garden. Rest effect tend nearly.",
+        "bio": "Ground simply senior add office particularly. Sort writer mean race member edge increase.\nGoal major tend could would. Represent message scene worker. West choose usually speak and."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
