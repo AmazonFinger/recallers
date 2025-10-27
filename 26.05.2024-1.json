@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Morrow",
+    "age": 11,
+    "address": {
+        "street": "Megan Shoals",
+        "city": "South Ivanstad",
+        "state": "Utah",
+        "zip": "01361"
+    },
+    "contact": {
+        "phone": "(975)594-4009x165",
+        "servicePhone": "800631831"
+    },
+    "birthday": "2014-18-11",
+    "ip": "216.251.44.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface common all many business most. Front and base strategy hair.\nSoldier beautiful artist clearly. Including me week build cell western break case. Go responsibility put Mr before southern.",
+        "bio": "Feel join rest tell by leader. Rich turn onto feeling large. Go serve lead size time doctor.\nFind care glass her. Hotel true must two put crime score. Require anything nation travel brother."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
