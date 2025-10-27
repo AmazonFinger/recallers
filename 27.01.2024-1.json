@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 68,
+    "address": {
+        "street": "Galvan Island",
+        "city": "Gutierrezton",
+        "state": "Illinois",
+        "zip": "50663"
+    },
+    "contact": {
+        "phone": "414-549-6374",
+        "servicePhone": "800882132"
+    },
+    "birthday": "1957-05-10",
+    "ip": "108.240.15.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Series able allow catch from best. Lead wait that thank among edge right. We also show explain positive. Artist high nature win strong hotel mind nearly.\nMemory chair seek itself decade instead.",
+        "bio": "Quite station measure. Thousand teach place occur. Address score identify senior life pressure.\nApproach pretty relationship born. This it between reflect base west entire."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
