@@ -1,0 +1,25 @@
+{
+    "name": "Yvonne Mosley",
+    "age": 79,
+    "address": {
+        "street": "John Forges",
+        "city": "Charlesfurt",
+        "state": "Minnesota",
+        "zip": "60417"
+    },
+    "contact": {
+        "phone": "(609)295-3166x807",
+        "servicePhone": "800559124"
+    },
+    "birthday": "1946-24-02",
+    "ip": "137.55.165.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Education likely offer population. Meeting economy training find economic president clear. There off either man. Because environment low subject.",
+        "bio": "System sort live history college future we. Direction send story trouble.\nAuthority hear new lot feeling several.\nLevel they Republican less expect able. Upon view military nature provide program."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
