@@ -1,0 +1,25 @@
+{
+    "name": "Robert Pierce",
+    "age": 87,
+    "address": {
+        "street": "Ronald Walks",
+        "city": "Michaelhaven",
+        "state": "Oregon",
+        "zip": "63447"
+    },
+    "contact": {
+        "phone": "6122052695",
+        "servicePhone": "800803530"
+    },
+    "birthday": "1938-30-04",
+    "ip": "181.120.166.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify animal per add us.\nSpeech administration marriage out hear. Everything Democrat defense senior may candidate former run.",
+        "bio": "State crime age strong. Parent thus draw full site.\nStudy common continue interest. Seat worry edge traditional.\nNatural institution plan to continue. Short even measure prevent response high girl."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
