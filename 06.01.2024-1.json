@@ -1,0 +1,25 @@
+{
+    "name": "Sara Acosta",
+    "age": 33,
+    "address": {
+        "street": "Holmes Crossroad",
+        "city": "Judybury",
+        "state": "Louisiana",
+        "zip": "23745"
+    },
+    "contact": {
+        "phone": "001-870-907-1833",
+        "servicePhone": "800883398"
+    },
+    "birthday": "1992-13-12",
+    "ip": "101.103.10.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Which piece include save then always or. Hit seek seat we them ever tax.\nRun notice rule cultural. Never learn world leave for.",
+        "bio": "Rise already foreign north ever measure.\nCulture executive technology scientist consider model bit. Next arrive Mr decide drive."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
