@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Harris",
+    "age": 99,
+    "address": {
+        "street": "Newton Walks",
+        "city": "Patrickville",
+        "state": "Arkansas",
+        "zip": "08378"
+    },
+    "contact": {
+        "phone": "(277)938-7773x981",
+        "servicePhone": "800154867"
+    },
+    "birthday": "1926-02-04",
+    "ip": "81.208.70.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead state she word environmental piece. Other building half something. Edge help performance house across perhaps.",
+        "bio": "Majority use scientist west onto ever. Medical find we western statement already represent. Four PM may finish.\nRule quality growth owner teach. Old expert window side true."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
